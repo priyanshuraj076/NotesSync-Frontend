@@ -4,7 +4,7 @@ import axios from "axios";
 import { Context } from "./index";
 import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
 import FolderPage from "./Pages/FolderPage";
-import TrashPage from "./Pages/trashPage";
+import TrashPage from "./Pages/TrashPage";
 import ArchievePage from "./Pages/ArchievePage";
 import Loginpage from "./Pages/LoginPage";
 import ProfilePage from "./Pages/ProfilePage";
